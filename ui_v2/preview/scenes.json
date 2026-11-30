@@ -1,0 +1,177 @@
+{
+  "main_dcv": [
+    ["gImage.jpg", 30, 0],
+    ["cell/--cell.jpg", 2, 2],
+    ["cell/-cell.jpg", 10, 2],
+    ["cell/cell8.jpg", 60, 1],
+    ["cell/cell-.jpg", 261, 2],
+    ["cell/cell--.jpg", 309, 2],
+    ["cell_rin.jpg", 0, 213],
+    ["mode/hold.jpg", 255, 25],
+    ["mode/rel.jpg", 205, 64],
+    ["mode/dc_v.jpg", 119, 90],
+    ["num/1.jpg", 96, 134],
+    ["num/2.jpg", 129, 134],
+    ["num/radix.jpg", 162, 134],
+    ["num/4.jpg", 176, 134],
+    ["num/8.jpg", 209, 134],
+    ["units/v.jpg", 258, 168]
+  ],
+  "main_acv_cn": [
+    ["cell/--cell.jpg", 2, 2],
+    ["cell/-cell.jpg", 10, 2],
+    ["cell/cell2.jpg", 60, 1],
+    ["cell/cell-.jpg", 261, 2],
+    ["cell/cell--.jpg", 309, 2],
+    ["cell_rin.jpg", 0, 213],
+    ["mode/ac_v_c.jpg", 106, 90],
+    ["num/minus.jpg", 60, 134],
+    ["num/0.jpg", 93, 134],
+    ["num/radix.jpg", 126, 134],
+    ["num/5.jpg", 140, 134],
+    ["num/2.jpg", 173, 134],
+    ["num/8.jpg", 206, 134],
+    ["units/mv.jpg", 250, 168]
+  ],
+  "theme2_main": [
+    ["motif2/electric_frame.jpg", 1, 0],
+    ["motif2/mode1_adorn1.jpg", 48, 56],
+    ["motif2/mode1_adorn2.jpg", 48, 163],
+    ["mode/mode2_ac_v.jpg", 0, 113],
+    ["mode/hold.jpg", 255, 25],
+    ["num/2.jpg", 96, 104],
+    ["num/3.jpg", 129, 104],
+    ["num/0.jpg", 162, 104],
+    ["num/radix.jpg", 195, 104],
+    ["num/4.jpg", 209, 104],
+    ["units/v.jpg", 258, 138],
+    ["mode/mode2_max.jpg", 36, 218]
+  ],
+  "ncv_theme1": [
+    ["ncv2.jpg", 0, 0],
+    ["ncv2_1.jpg", 95, 90],
+    ["ncv2_1.jpg", 95, 140],
+    ["ncv2_2.jpg", 65, 60],
+    ["ncv2_2.jpg", 65, 160]
+  ],
+  "ncv_theme2": [
+    ["motif2/ncv0.jpg", 0, 0],
+    ["motif2/ncv3_up_1.jpg", 95, 90],
+    ["motif2/ncv3_do_1.jpg", 95, 140],
+    ["motif2/ncv3_up_2.jpg", 65, 60],
+    ["motif2/ncv3_do_2.jpg", 65, 160],
+    ["motif2/ncv3_up_3.jpg", 30, 20],
+    ["motif2/ncv3_do_3.jpg", 30, 195]
+  ],
+  "live_detected": [
+    ["live1.jpg", 0, 0]
+  ],
+  "record_history": [
+    ["menu/english/mode_set.jpg", 0, 0],
+    ["menu/english/history.jpg", 0, 80],
+    ["menu/english/history_.jpg", 131, 8],
+    ["history/_v.jpg", 142, 36],
+    ["history/~v.jpg", 142, 62],
+    ["history/_a.jpg", 142, 88],
+    ["history/res.jpg", 142, 114],
+    ["history/cap.jpg", 142, 140],
+    ["history/hz.jpg", 142, 166],
+    ["history/ol.jpg", 142, 192],
+    ["history/temp.jpg", 142, 216]
+  ],
+  "monitor_threshold": [
+    ["cell/--cell.jpg", 2, 2],
+    ["cell/-cell.jpg", 10, 2],
+    ["cell/cell7.jpg", 60, 1],
+    ["cell/cell-.jpg", 261, 2],
+    ["cell/cell--.jpg", 309, 2],
+    ["mode3_medi1.jpg", 19, 22],
+    ["mode3_medi2.jpg", 120, 22],
+    ["mode3_medi3.jpg", 199, 22],
+    ["mode/dc_v.jpg", 119, 90],
+    ["num/5.jpg", 112, 134],
+    ["num/radix.jpg", 145, 134],
+    ["num/0.jpg", 159, 134],
+    ["num/2.jpg", 192, 134],
+    ["units/v.jpg", 258, 168],
+    ["menu/english/mode3_value.jpg", 10, 206]
+  ],
+  "threshold_settings": [
+    ["menu/english/mode_set.jpg", 0, 0],
+    ["menu/english/value.jpg", 0, 40],
+    ["menu/value1.jpg", 131, 0],
+    ["menu/english/voltage.jpg", 140, 4],
+    ["menu/english/electric.jpg", 140, 81],
+    ["menu/english/tep.jpg", 140, 159],
+    ["menu/min_.jpg", 141, 182],
+    ["menu/max_min_up_below_.jpg", 193, 182],
+    ["menu/max_min_up_below_.jpg", 193, 203],
+    ["menu/c_.jpg", 282, 185],
+    ["menu/max_min_right_.jpg", 301, 182]
+  ],
+  "language_menu": [
+    ["menu/english/mode_set.jpg", 0, 0],
+    ["menu/english/install.jpg", 0, 120],
+    ["menu/english/lan.jpg", 140, 8],
+    ["menu/english_.jpg", 144, 34],
+    ["menu/chinese.jpg", 244, 35],
+    ["menu/german.jpg", 144, 62],
+    ["menu/english/poweroff.jpg", 140, 90],
+    ["menu/5min.jpg", 144, 114],
+    ["menu/15min_.jpg", 224, 114],
+    ["menu/english/light.jpg", 140, 142],
+    ["menu/lighting1_.jpg", 142, 166],
+    ["menu/english/tem_unit.jpg", 140, 196],
+    ["menu/lighting_c_.jpg", 144, 218],
+    ["menu/lighting_f.jpg", 206, 218]
+  ],
+  "settings_menu": [
+    ["menu/english/mode_set.jpg", 0, 0],
+    ["menu/english/recover.jpg", 0, 160],
+    ["menu/english/recover1.jpg", 131, 0],
+    ["menu/english/recover1_2.jpg", 143, 147]
+  ],
+  "low_battery_dialog": [
+    ["cell/--cell.jpg", 2, 2],
+    ["cell/-cell.jpg", 10, 2],
+    ["cell/cell0.jpg", 60, 1],
+    ["cell/cell-.jpg", 261, 2],
+    ["cell/cell--.jpg", 309, 2],
+    ["menu/english/close.jpg", 40, 63],
+    ["time/8.jpg", 132, 124]
+  ],
+  "charging_warning": [
+    ["menu/recharge.jpg", 123, 22],
+    ["menu/english/recharge1.jpg", 0, 86]
+  ],
+  "boot_splash": [
+    ["on.jpg", 0, 0]
+  ],
+  "lang_japanese": [
+    ["menu/japanese/mode_set.jpg", 0, 0],
+    ["menu/japanese/mode.jpg", 0, 0],
+    ["menu/japanese/mode1_.jpg", 157, 46],
+    ["menu/japanese/mode2.jpg", 157, 102],
+    ["menu/japanese/mode3.jpg", 157, 158]
+  ],
+  "lang_portuguese": [
+    ["menu/portuguese/mode_set.jpg", 0, 0],
+    ["menu/portuguese/recover.jpg", 0, 160],
+    ["menu/portuguese/recover1.jpg", 131, 0],
+    ["menu/portuguese/recover1_2.jpg", 143, 147]
+  ],
+  "lang_russian": [
+    ["menu/russian/mode_set.jpg", 0, 0],
+    ["menu/russian/mode.jpg", 0, 0],
+    ["menu/russian/mode1.jpg", 157, 46],
+    ["menu/russian/mode2_.jpg", 157, 102],
+    ["menu/russian/mode3.jpg", 157, 158]
+  ],
+  "lang_german": [
+    ["menu/german/mode_set.jpg", 0, 0],
+    ["menu/german/mode.jpg", 0, 0],
+    ["menu/german/mode1_.jpg", 157, 46],
+    ["menu/german/mode2.jpg", 157, 102],
+    ["menu/german/mode3.jpg", 157, 158]
+  ]
+}

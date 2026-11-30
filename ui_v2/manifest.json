@@ -1,0 +1,3134 @@
+[
+ {
+  "path": "cell/--cell.jpg",
+  "width": 8,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8468,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/-cell.jpg",
+  "width": 50,
+  "height": 2,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8327,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell--.jpg",
+  "width": 8,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8457,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell-.jpg",
+  "width": 51,
+  "height": 2,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8210,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell0.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11461,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell1.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11964,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell2.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12218,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell3.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12478,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell4.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12773,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell5.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12961,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell6.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13290,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell7.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13476,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell8.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13721,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell/cell9.jpg",
+  "width": 202,
+  "height": 10,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13791,
+  "role": "battery level icon (cell0..9 = charge steps, -cell/--cell = low states)"
+ },
+ {
+  "path": "cell_rin.jpg",
+  "width": 320,
+  "height": 27,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9498,
+  "role": "UI element (see reference image)"
+ },
+ {
+  "path": "gImage.jpg",
+  "width": 260,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 24756,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_down1.jpg",
+  "width": 258,
+  "height": 40,
+  "subsampling": "4:4:4",
+  "stock_bytes": 15589,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_down2.jpg",
+  "width": 202,
+  "height": 14,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12708,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_down3.jpg",
+  "width": 163,
+  "height": 12,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12395,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_down4.jpg",
+  "width": 115,
+  "height": 8,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12017,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_up1.jpg",
+  "width": 254,
+  "height": 53,
+  "subsampling": "4:4:4",
+  "stock_bytes": 15469,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_up2.jpg",
+  "width": 202,
+  "height": 14,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12884,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_up3.jpg",
+  "width": 163,
+  "height": 12,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12701,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "gImage_up4.jpg",
+  "width": 115,
+  "height": 8,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12012,
+  "role": "analog-style bar/gauge element of the main screen"
+ },
+ {
+  "path": "history/_a.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8914,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/_a_c.jpg",
+  "width": 57,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13709,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/_ma.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9620,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/_v.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8924,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/_v_c.jpg",
+  "width": 56,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13604,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/cap.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:2:0",
+  "stock_bytes": 798,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/cap_c.jpg",
+  "width": 28,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12821,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/hz.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9017,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/hz_c.jpg",
+  "width": 28,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12975,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/ol.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:2:0",
+  "stock_bytes": 1074,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/ol_c.jpg",
+  "width": 74,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 14085,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/res.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8667,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/res_c.jpg",
+  "width": 28,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13007,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/temp.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9895,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/temp_c.jpg",
+  "width": 28,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13114,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/~a.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8944,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/~a_c.jpg",
+  "width": 56,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13675,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/~ma.jpg.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9699,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/~v.jpg",
+  "width": 76,
+  "height": 16,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8882,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "history/~v_c.jpg",
+  "width": 56,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13732,
+  "role": "record-mode history list icon per function; *_c = selected"
+ },
+ {
+  "path": "live.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 4487,
+  "role": "LIVE wire detection screen art"
+ },
+ {
+  "path": "live1.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 8224,
+  "role": "LIVE wire detection screen art"
+ },
+ {
+  "path": "menu/15min.jpg",
+  "width": 85,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2450,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/15min_.jpg",
+  "width": 85,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3236,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/30min.jpg",
+  "width": 85,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2481,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/30min_.jpg",
+  "width": 85,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3283,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/5min.jpg",
+  "width": 74,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2217,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/5min_.jpg",
+  "width": 74,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2839,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/a.jpg",
+  "width": 17,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12156,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/a_.jpg",
+  "width": 17,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12315,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/about.jpg",
+  "width": 189,
+  "height": 76,
+  "subsampling": "4:4:4",
+  "stock_bytes": 29751,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/c.jpg",
+  "width": 17,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12246,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/c_.jpg",
+  "width": 17,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13051,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/chinese.jpg",
+  "width": 66,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2208,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/chinese/close.jpg",
+  "width": 239,
+  "height": 113,
+  "subsampling": "4:4:4",
+  "stock_bytes": 18828,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/lan.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:2:0",
+  "stock_bytes": 1556,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/light.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:2:0",
+  "stock_bytes": 1582,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/mode3_value.jpg",
+  "width": 302,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 18807,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/poweroff.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:2:0",
+  "stock_bytes": 2563,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/recharge1.jpg",
+  "width": 320,
+  "height": 66,
+  "subsampling": "4:4:4",
+  "stock_bytes": 23034,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/recover1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 34209,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/recover1_1.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9752,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/recover1_2.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11432,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese/tem_unit.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:2:0",
+  "stock_bytes": 2489,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/chinese_.jpg",
+  "width": 66,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2849,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/english.jpg",
+  "width": 94,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2746,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/english/close.jpg",
+  "width": 239,
+  "height": 113,
+  "subsampling": "4:4:4",
+  "stock_bytes": 22478,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/electric.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11178,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/history.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3448,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/history_.jpg",
+  "width": 189,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4609,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/install.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5423,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/lan.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12225,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/light.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12089,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/message.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4335,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5151,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode1.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12677,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode1_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4411,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode2.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13670,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode2_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5172,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode3.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12697,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode3_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4317,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode3_value.jpg",
+  "width": 300,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 17030,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/mode_set.jpg",
+  "width": 131,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 15424,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/poweroff.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13020,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/recharge1.jpg",
+  "width": 320,
+  "height": 66,
+  "subsampling": "4:4:4",
+  "stock_bytes": 30070,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/recover.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3242,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/recover1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 19111,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/recover1_1.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8867,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/recover1_2.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8601,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/tem_unit.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11822,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/tep.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11812,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/value.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 7833,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english/voltage.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10721,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/english_.jpg",
+  "width": 94,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3883,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/german.jpg",
+  "width": 101,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2761,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/german/close.jpg",
+  "width": 239,
+  "height": 113,
+  "subsampling": "4:4:4",
+  "stock_bytes": 25411,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/electric.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10219,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/history.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5624,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/history_.jpg",
+  "width": 189,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5722,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/install.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 7585,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/lan.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11571,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/light.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10675,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/message.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2729,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5407,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode1.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13566,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode1_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 6005,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode2.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13287,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode2_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5188,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode3.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12144,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode3_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4375,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode3_value.jpg",
+  "width": 302,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 20516,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/mode_set.jpg",
+  "width": 131,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 35605,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/poweroff.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12714,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/recharge1.jpg",
+  "width": 320,
+  "height": 66,
+  "subsampling": "4:4:4",
+  "stock_bytes": 35640,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/recover.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3230,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/recover1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 21915,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/recover1_1.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 6409,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/recover1_2.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 6163,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/tem_unit.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11447,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/tep.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11437,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/value.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 26425,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german/voltage.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11619,
+  "role": "localized menu/dialog panel - text must be redrawn in the SAME language and meaning as the reference"
+ },
+ {
+  "path": "menu/german_.jpg",
+  "width": 101,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3818,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting1.jpg",
+  "width": 168,
+  "height": 24,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2296,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting1_.jpg",
+  "width": 168,
+  "height": 24,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3286,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting2.jpg",
+  "width": 168,
+  "height": 24,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2350,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting2_.jpg",
+  "width": 168,
+  "height": 24,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3199,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting3.jpg",
+  "width": 168,
+  "height": 24,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2358,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting3_.jpg",
+  "width": 168,
+  "height": 24,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3046,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting_c.jpg",
+  "width": 46,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1746,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting_c_.jpg",
+  "width": 46,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1922,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting_f.jpg",
+  "width": 46,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1700,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/lighting_f_.jpg",
+  "width": 46,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1856,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/max.jpg",
+  "width": 52,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9788,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/max_.jpg",
+  "width": 52,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10690,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/max_min_right.jpg",
+  "width": 8,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8326,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/max_min_right_.jpg",
+  "width": 8,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8534,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/max_min_up_below.jpg",
+  "width": 109,
+  "height": 1,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8291,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/max_min_up_below_.jpg",
+  "width": 108,
+  "height": 1,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8326,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/min.jpg",
+  "width": 52,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10283,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/min_.jpg",
+  "width": 52,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10352,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/recharge.jpg",
+  "width": 75,
+  "height": 196,
+  "subsampling": "4:4:4",
+  "stock_bytes": 21646,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/v.jpg",
+  "width": 17,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12673,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/v_.jpg",
+  "width": 17,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12914,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "menu/value1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 30409,
+  "role": "settings menu element; *_ suffix = selected/focused state"
+ },
+ {
+  "path": "mode/a-.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3380,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/a-_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3573,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/a.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2721,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/a_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3619,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_a-.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11985,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_a.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10438,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_a_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 14891,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_dc_v.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11578,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_dc_v_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11353,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_v.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2246,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ac_v_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4457,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/cap.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2019,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/cap_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2788,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/dc_a-.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13591,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/dc_a.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11947,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/dc_a_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 14845,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/dc_v.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2925,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/dc_v_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4381,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/hold.jpg",
+  "width": 48,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2303,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/hz.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2396,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/hz_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2902,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_a-_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3417,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_a.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3025,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_a_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3503,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ac_a-.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3332,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ac_a.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2742,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ac_a_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 15078,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ac_v.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2971,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ac_v_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4417,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_cap.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2396,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_cap_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2847,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_dc_a.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2699,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_dc_a_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 15173,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_dc_ma.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3288,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_dc_v.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2994,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_dc_v_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4462,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_hz.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2878,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_hz_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2864,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ma.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3607,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_max.jpg",
+  "width": 204,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 16204,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_max_c.jpg",
+  "width": 204,
+  "height": 18,
+  "subsampling": "4:4:4",
+  "stock_bytes": 16847,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ol.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3465,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_ol_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5196,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_r.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2708,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_r_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2837,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_tem.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4190,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_tem_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3041,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_v.jpg",
+  "width": 34,
+  "height": 50,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3274,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/mode2_v_c.jpg",
+  "width": 20,
+  "height": 126,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11995,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ol.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2871,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/ol_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5072,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/r.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2273,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/r_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2727,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/rel.jpg",
+  "width": 36,
+  "height": 15,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2003,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/temp.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11935,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/temp_c.jpg",
+  "width": 107,
+  "height": 22,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2920,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode/\u7ec4 1.jpg",
+  "width": 83,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3703,
+  "role": "function/mode badge (DCV, ACV, A, ohm, cap, Hz, temp, HOLD, REL...); *_c = selected/highlighted state; mode2_* = Theme 2 layout"
+ },
+ {
+  "path": "mode3_max1.jpg",
+  "width": 101,
+  "height": 100,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3899,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_max2.jpg",
+  "width": 79,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1974,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_max3.jpg",
+  "width": 101,
+  "height": 100,
+  "subsampling": "4:4:4",
+  "stock_bytes": 6891,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_medi1.jpg",
+  "width": 101,
+  "height": 100,
+  "subsampling": "4:4:4",
+  "stock_bytes": 6794,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_medi2.jpg",
+  "width": 79,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4022,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_medi3.jpg",
+  "width": 101,
+  "height": 100,
+  "subsampling": "4:4:4",
+  "stock_bytes": 6723,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_min1.jpg",
+  "width": 101,
+  "height": 100,
+  "subsampling": "4:4:4",
+  "stock_bytes": 7174,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "mode3_min3.jpg",
+  "width": 101,
+  "height": 100,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4009,
+  "role": "Monitor mode (threshold) gauge segment: min/medi/max states"
+ },
+ {
+  "path": "motif2/electric_frame.jpg",
+  "width": 318,
+  "height": 22,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12978,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/menu_adorn1.jpg",
+  "width": 320,
+  "height": 29,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11777,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/menu_adorn2.jpg",
+  "width": 320,
+  "height": 29,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11833,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/mode1_adorn1.jpg",
+  "width": 225,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11589,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/mode1_adorn2.jpg",
+  "width": 224,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11877,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/mode3_value.jpg",
+  "width": 321,
+  "height": 34,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12317,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv0.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 18231,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv1_do_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11585,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv1_do_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11929,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv1_do_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12098,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv1_up_1.jpg",
+  "width": 131,
+  "height": 23,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11539,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv1_up_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11905,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv1_up_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12164,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv2_do_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11547,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv2_do_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11935,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv2_do_3.jpg",
+  "width": 264,
+  "height": 40,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12239,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv2_up_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11456,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv2_up_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11924,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv2_up_3.jpg",
+  "width": 264,
+  "height": 40,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12224,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv3_do_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11495,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv3_do_2.jpg",
+  "width": 201,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11825,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv3_do_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12091,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv3_up_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11407,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv3_up_2.jpg",
+  "width": 201,
+  "height": 32,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11783,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "motif2/ncv3_up_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:2:0",
+  "stock_bytes": 12070,
+  "role": "Theme 2 (alternate theme) decoration/background element"
+ },
+ {
+  "path": "ncv0.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 11196,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv1.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 19881,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv1_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2507,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv1_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3543,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv1_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4580,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv2.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 19900,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv2_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2823,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv2_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3909,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv2_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5101,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv3.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 20043,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv3_1.jpg",
+  "width": 132,
+  "height": 23,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2536,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv3_2.jpg",
+  "width": 202,
+  "height": 32,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3495,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "ncv3_3.jpg",
+  "width": 265,
+  "height": 40,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4434,
+  "role": "NCV (non-contact voltage) detector screen art; _1.._3 = field-strength steps"
+ },
+ {
+  "path": "num/0.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2926,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/1.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10252,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/2.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2791,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/3.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2779,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/4.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2528,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/5.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2786,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/6.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2895,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/7.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2196,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/8.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3041,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/9.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2939,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/a.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2964,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/e.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11885,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/l.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2362,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/minus.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1804,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/radix.jpg",
+  "width": 14,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1789,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/t.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2354,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "num/u.jpg",
+  "width": 33,
+  "height": 51,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2822,
+  "role": "numeral glyph for the main reading (digits, radix point, minus, and letters for OL/AUTO etc.)"
+ },
+ {
+  "path": "on.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 38303,
+  "role": "boot splash"
+ },
+ {
+  "path": "on1.jpg",
+  "width": 320,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 10697,
+  "role": "boot splash"
+ },
+ {
+  "path": "time/1.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 2848,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/10.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4450,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/2.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3551,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/3.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3436,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/4.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3366,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/5.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3331,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/6.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3409,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/7.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3218,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/8.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3416,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "time/9.jpg",
+  "width": 55,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3459,
+  "role": "auto power-off / time related element"
+ },
+ {
+  "path": "units/a.jpg",
+  "width": 14,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1604,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/c.jpg",
+  "width": 19,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9042,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/f.jpg",
+  "width": 18,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8714,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/hz.jpg",
+  "width": 20,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13047,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/khz.jpg",
+  "width": 31,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13507,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/kr.jpg",
+  "width": 25,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1859,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/ma.jpg",
+  "width": 30,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1869,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/mf.jpg",
+  "width": 26,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1742,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/mhz.jpg",
+  "width": 35,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13526,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/mr.jpg",
+  "width": 30,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1952,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/mv.jpg",
+  "width": 29,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1828,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/nf.jpg",
+  "width": 20,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1624,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/r.jpg",
+  "width": 14,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1620,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/ua.jpg",
+  "width": 21,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 9548,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/uf.jpg",
+  "width": 18,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1643,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "units/v.jpg",
+  "width": 12,
+  "height": 13,
+  "subsampling": "4:4:4",
+  "stock_bytes": 1530,
+  "role": "measurement unit label shown next to the reading"
+ },
+ {
+  "path": "menu/japanese/close.jpg",
+  "width": 239,
+  "height": 113,
+  "subsampling": "4:4:4",
+  "stock_bytes": 22478,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/close.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/close.jpg"
+ },
+ {
+  "path": "menu/japanese/electric.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11178,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/electric.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/electric.jpg"
+ },
+ {
+  "path": "menu/japanese/history.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3448,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/history.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/history.jpg"
+ },
+ {
+  "path": "menu/japanese/history_.jpg",
+  "width": 189,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4609,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/history_.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/history_.jpg"
+ },
+ {
+  "path": "menu/japanese/install.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5423,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/install.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/install.jpg"
+ },
+ {
+  "path": "menu/japanese/lan.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12225,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/lan.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/lan.jpg"
+ },
+ {
+  "path": "menu/japanese/light.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12089,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/light.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/light.jpg"
+ },
+ {
+  "path": "menu/japanese/message.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4335,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/message.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/message.jpg"
+ },
+ {
+  "path": "menu/japanese/mode.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5151,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode.jpg"
+ },
+ {
+  "path": "menu/japanese/mode1.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12677,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode1.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode1.jpg"
+ },
+ {
+  "path": "menu/japanese/mode1_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4411,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode1_.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode1_.jpg"
+ },
+ {
+  "path": "menu/japanese/mode2.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13670,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode2.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode2.jpg"
+ },
+ {
+  "path": "menu/japanese/mode2_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5172,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode2_.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode2_.jpg"
+ },
+ {
+  "path": "menu/japanese/mode3.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12697,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode3.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3.jpg"
+ },
+ {
+  "path": "menu/japanese/mode3_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4317,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode3_.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3_.jpg"
+ },
+ {
+  "path": "menu/japanese/mode3_value.jpg",
+  "width": 300,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 17030,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode3_value.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3_value.jpg"
+ },
+ {
+  "path": "menu/japanese/mode_set.jpg",
+  "width": 131,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 15424,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/mode_set.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode_set.jpg"
+ },
+ {
+  "path": "menu/japanese/poweroff.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13020,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/poweroff.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/poweroff.jpg"
+ },
+ {
+  "path": "menu/japanese/recharge1.jpg",
+  "width": 320,
+  "height": 66,
+  "subsampling": "4:4:4",
+  "stock_bytes": 30070,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/recharge1.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/recharge1.jpg"
+ },
+ {
+  "path": "menu/japanese/recover.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3242,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/recover.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover.jpg"
+ },
+ {
+  "path": "menu/japanese/recover1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 19111,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/recover1.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1.jpg"
+ },
+ {
+  "path": "menu/japanese/recover1_1.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8867,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/recover1_1.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1_1.jpg"
+ },
+ {
+  "path": "menu/japanese/recover1_2.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8601,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/recover1_2.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1_2.jpg"
+ },
+ {
+  "path": "menu/japanese/tem_unit.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11822,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/tem_unit.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/tem_unit.jpg"
+ },
+ {
+  "path": "menu/japanese/tep.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11812,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/tep.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/tep.jpg"
+ },
+ {
+  "path": "menu/japanese/value.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 7833,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/value.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/value.jpg"
+ },
+ {
+  "path": "menu/japanese/voltage.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10721,
+  "role": "NEW LANGUAGE (Japanese): same panel as menu/english/voltage.jpg - translate its meaning into Japanese; firmware already supports menu/japanese/ but stock flash lacks the folder",
+  "ref": "menu/english/voltage.jpg"
+ },
+ {
+  "path": "menu/portuguese/close.jpg",
+  "width": 239,
+  "height": 113,
+  "subsampling": "4:4:4",
+  "stock_bytes": 22478,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/close.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/close.jpg"
+ },
+ {
+  "path": "menu/portuguese/electric.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11178,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/electric.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/electric.jpg"
+ },
+ {
+  "path": "menu/portuguese/history.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3448,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/history.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/history.jpg"
+ },
+ {
+  "path": "menu/portuguese/history_.jpg",
+  "width": 189,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4609,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/history_.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/history_.jpg"
+ },
+ {
+  "path": "menu/portuguese/install.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5423,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/install.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/install.jpg"
+ },
+ {
+  "path": "menu/portuguese/lan.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12225,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/lan.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/lan.jpg"
+ },
+ {
+  "path": "menu/portuguese/light.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12089,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/light.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/light.jpg"
+ },
+ {
+  "path": "menu/portuguese/message.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4335,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/message.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/message.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5151,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode1.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12677,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode1.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode1.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode1_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4411,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode1_.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode1_.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode2.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13670,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode2.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode2.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode2_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5172,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode2_.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode2_.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode3.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12697,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode3.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode3_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4317,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode3_.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3_.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode3_value.jpg",
+  "width": 300,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 17030,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode3_value.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3_value.jpg"
+ },
+ {
+  "path": "menu/portuguese/mode_set.jpg",
+  "width": 131,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 15424,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/mode_set.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/mode_set.jpg"
+ },
+ {
+  "path": "menu/portuguese/poweroff.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13020,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/poweroff.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/poweroff.jpg"
+ },
+ {
+  "path": "menu/portuguese/recharge1.jpg",
+  "width": 320,
+  "height": 66,
+  "subsampling": "4:4:4",
+  "stock_bytes": 30070,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/recharge1.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/recharge1.jpg"
+ },
+ {
+  "path": "menu/portuguese/recover.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3242,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/recover.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover.jpg"
+ },
+ {
+  "path": "menu/portuguese/recover1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 19111,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/recover1.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1.jpg"
+ },
+ {
+  "path": "menu/portuguese/recover1_1.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8867,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/recover1_1.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1_1.jpg"
+ },
+ {
+  "path": "menu/portuguese/recover1_2.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8601,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/recover1_2.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1_2.jpg"
+ },
+ {
+  "path": "menu/portuguese/tem_unit.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11822,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/tem_unit.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/tem_unit.jpg"
+ },
+ {
+  "path": "menu/portuguese/tep.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11812,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/tep.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/tep.jpg"
+ },
+ {
+  "path": "menu/portuguese/value.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 7833,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/value.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/value.jpg"
+ },
+ {
+  "path": "menu/portuguese/voltage.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10721,
+  "role": "NEW LANGUAGE (Portuguese (Brazil/Portugal neutral)): same panel as menu/english/voltage.jpg - translate its meaning into Portuguese (Brazil/Portugal neutral); firmware already supports menu/portuguese/ but stock flash lacks the folder",
+  "ref": "menu/english/voltage.jpg"
+ },
+ {
+  "path": "menu/russian/close.jpg",
+  "width": 239,
+  "height": 113,
+  "subsampling": "4:4:4",
+  "stock_bytes": 22478,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/close.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/close.jpg"
+ },
+ {
+  "path": "menu/russian/electric.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11178,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/electric.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/electric.jpg"
+ },
+ {
+  "path": "menu/russian/history.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3448,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/history.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/history.jpg"
+ },
+ {
+  "path": "menu/russian/history_.jpg",
+  "width": 189,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4609,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/history_.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/history_.jpg"
+ },
+ {
+  "path": "menu/russian/install.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5423,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/install.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/install.jpg"
+ },
+ {
+  "path": "menu/russian/lan.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12225,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/lan.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/lan.jpg"
+ },
+ {
+  "path": "menu/russian/light.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12089,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/light.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/light.jpg"
+ },
+ {
+  "path": "menu/russian/message.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4335,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/message.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/message.jpg"
+ },
+ {
+  "path": "menu/russian/mode.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5151,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode.jpg"
+ },
+ {
+  "path": "menu/russian/mode1.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12677,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode1.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode1.jpg"
+ },
+ {
+  "path": "menu/russian/mode1_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4411,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode1_.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode1_.jpg"
+ },
+ {
+  "path": "menu/russian/mode2.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13670,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode2.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode2.jpg"
+ },
+ {
+  "path": "menu/russian/mode2_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 5172,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode2_.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode2_.jpg"
+ },
+ {
+  "path": "menu/russian/mode3.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 12697,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode3.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3.jpg"
+ },
+ {
+  "path": "menu/russian/mode3_.jpg",
+  "width": 137,
+  "height": 34,
+  "subsampling": "4:4:4",
+  "stock_bytes": 4317,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode3_.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3_.jpg"
+ },
+ {
+  "path": "menu/russian/mode3_value.jpg",
+  "width": 300,
+  "height": 30,
+  "subsampling": "4:4:4",
+  "stock_bytes": 17030,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode3_value.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode3_value.jpg"
+ },
+ {
+  "path": "menu/russian/mode_set.jpg",
+  "width": 131,
+  "height": 240,
+  "subsampling": "4:2:0",
+  "stock_bytes": 15424,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/mode_set.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/mode_set.jpg"
+ },
+ {
+  "path": "menu/russian/poweroff.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 13020,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/poweroff.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/poweroff.jpg"
+ },
+ {
+  "path": "menu/russian/recharge1.jpg",
+  "width": 320,
+  "height": 66,
+  "subsampling": "4:4:4",
+  "stock_bytes": 30070,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/recharge1.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/recharge1.jpg"
+ },
+ {
+  "path": "menu/russian/recover.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3242,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/recover.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/recover.jpg"
+ },
+ {
+  "path": "menu/russian/recover1.jpg",
+  "width": 189,
+  "height": 240,
+  "subsampling": "4:4:4",
+  "stock_bytes": 19111,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/recover1.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1.jpg"
+ },
+ {
+  "path": "menu/russian/recover1_1.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8867,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/recover1_1.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1_1.jpg"
+ },
+ {
+  "path": "menu/russian/recover1_2.jpg",
+  "width": 166,
+  "height": 71,
+  "subsampling": "4:4:4",
+  "stock_bytes": 8601,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/recover1_2.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/recover1_2.jpg"
+ },
+ {
+  "path": "menu/russian/tem_unit.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11822,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/tem_unit.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/tem_unit.jpg"
+ },
+ {
+  "path": "menu/russian/tep.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 11812,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/tep.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/tep.jpg"
+ },
+ {
+  "path": "menu/russian/value.jpg",
+  "width": 131,
+  "height": 41,
+  "subsampling": "4:4:4",
+  "stock_bytes": 7833,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/value.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/value.jpg"
+ },
+ {
+  "path": "menu/russian/voltage.jpg",
+  "width": 171,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 10721,
+  "role": "NEW LANGUAGE (Russian): same panel as menu/english/voltage.jpg - translate its meaning into Russian; firmware already supports menu/russian/ but stock flash lacks the folder",
+  "ref": "menu/english/voltage.jpg"
+ },
+ {
+  "path": "menu/japanese_.jpg",
+  "width": 101,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3818,
+  "role": "NEW language-picker tile for japanese (label '\u65e5\u672c\u8a9e'), same style/size/state as menu/german_.jpg; referenced by firmware, missing from stock flash",
+  "ref": "menu/german_.jpg"
+ },
+ {
+  "path": "menu/portuguese_.jpg",
+  "width": 101,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3818,
+  "role": "NEW language-picker tile for portuguese (label 'Portugu\u00eas'), same style/size/state as menu/german_.jpg; referenced by firmware, missing from stock flash",
+  "ref": "menu/german_.jpg"
+ },
+ {
+  "path": "menu/russian_.jpg",
+  "width": 101,
+  "height": 20,
+  "subsampling": "4:4:4",
+  "stock_bytes": 3818,
+  "role": "NEW language-picker tile for russian (label '\u0420\u0443\u0441\u0441\u043a\u0438\u0439'), same style/size/state as menu/german_.jpg; referenced by firmware, missing from stock flash",
+  "ref": "menu/german_.jpg"
+ }
+]

@@ -1,0 +1,442 @@
+{
+ "LOGO.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "cell/--cell.jpg": [
+  [
+   2,
+   2
+  ]
+ ],
+ "cell/-cell.jpg": [
+  [
+   10,
+   2
+  ]
+ ],
+ "cell/cell--.jpg": [
+  [
+   309,
+   2
+  ]
+ ],
+ "cell/cell-.jpg": [
+  [
+   261,
+   2
+  ]
+ ],
+ "cell/cell9.jpg": [
+  [
+   60,
+   1
+  ]
+ ],
+ "cell_rin.jpg": [
+  [
+   0,
+   213
+  ]
+ ],
+ "gImage.jpg": [
+  [
+   30,
+   0
+  ]
+ ],
+ "live.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "menu/about.jpg": [
+  [
+   131,
+   50
+  ]
+ ],
+ "menu/chinese.jpg": [
+  [
+   42,
+   112
+  ]
+ ],
+ "menu/chinese_.jpg": [
+  [
+   42,
+   112
+  ]
+ ],
+ "menu/english.jpg": [
+  [
+   186,
+   112
+  ]
+ ],
+ "menu/lighting1.jpg": [
+  [
+   140,
+   152
+  ]
+ ],
+ "menu/max_min_right.jpg": [
+  [
+   301,
+   27
+  ]
+ ],
+ "menu/min.jpg": [
+  [
+   141,
+   27
+  ]
+ ],
+ "menu/min_.jpg": [
+  [
+   141,
+   182
+  ]
+ ],
+ "menu/mode_set.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "menu/recharge.jpg": [
+  [
+   123,
+   22
+  ]
+ ],
+ "menu/v.jpg": [
+  [
+   282,
+   30
+  ]
+ ],
+ "menu/v_.jpg": [
+  [
+   282,
+   185
+  ]
+ ],
+ "menu/value1.jpg": [
+  [
+   131,
+   0
+  ]
+ ],
+ "mode/ac_v.jpg": [
+  [
+   119,
+   90
+  ]
+ ],
+ "mode/dc_v.jpg": [
+  [
+   119,
+   90
+  ]
+ ],
+ "mode/hold.jpg": [
+  [
+   136,
+   174
+  ],
+  [
+   255,
+   25
+  ]
+ ],
+ "mode/mode2_ac_v.jpg": [
+  [
+   0,
+   113
+  ]
+ ],
+ "mode/mode2_dc_a_c.jpg": [
+  [
+   8,
+   68
+  ]
+ ],
+ "mode/mode2_max.jpg": [
+  [
+   36,
+   218
+  ]
+ ],
+ "mode/rel.jpg": [
+  [
+   205,
+   64
+  ]
+ ],
+ "motif2/electric_frame.jpg": [
+  [
+   1,
+   0
+  ]
+ ],
+ "motif2/menu_adorn1.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "motif2/menu_adorn2.jpg": [
+  [
+   0,
+   211
+  ]
+ ],
+ "motif2/mode1_adorn1.jpg": [
+  [
+   48,
+   56
+  ]
+ ],
+ "motif2/mode1_adorn2.jpg": [
+  [
+   48,
+   163
+  ]
+ ],
+ "motif2/mode3_value.jpg": [
+  [
+   0,
+   207
+  ]
+ ],
+ "motif2/ncv0.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "motif2/ncv1_do_1.jpg": [
+  [
+   95,
+   140
+  ]
+ ],
+ "motif2/ncv1_do_2.jpg": [
+  [
+   65,
+   160
+  ]
+ ],
+ "motif2/ncv1_up_1.jpg": [
+  [
+   95,
+   90
+  ]
+ ],
+ "motif2/ncv1_up_2.jpg": [
+  [
+   65,
+   60
+  ]
+ ],
+ "motif2/ncv1_up_3.jpg": [
+  [
+   30,
+   20
+  ]
+ ],
+ "motif2/ncv2_do_1.jpg": [
+  [
+   95,
+   140
+  ]
+ ],
+ "motif2/ncv2_do_2.jpg": [
+  [
+   65,
+   160
+  ]
+ ],
+ "motif2/ncv2_up_1.jpg": [
+  [
+   95,
+   90
+  ]
+ ],
+ "motif2/ncv2_up_2.jpg": [
+  [
+   65,
+   60
+  ]
+ ],
+ "motif2/ncv2_up_3.jpg": [
+  [
+   30,
+   20
+  ]
+ ],
+ "motif2/ncv3_do_1.jpg": [
+  [
+   95,
+   140
+  ]
+ ],
+ "motif2/ncv3_do_2.jpg": [
+  [
+   65,
+   160
+  ]
+ ],
+ "motif2/ncv3_up_1.jpg": [
+  [
+   95,
+   90
+  ]
+ ],
+ "motif2/ncv3_up_2.jpg": [
+  [
+   65,
+   60
+  ]
+ ],
+ "motif2/ncv3_up_3.jpg": [
+  [
+   30,
+   20
+  ]
+ ],
+ "ncv1.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "ncv1_1.jpg": [
+  [
+   95,
+   140
+  ]
+ ],
+ "ncv1_2.jpg": [
+  [
+   65,
+   60
+  ],
+  [
+   65,
+   160
+  ]
+ ],
+ "ncv1_3.jpg": [
+  [
+   30,
+   20
+  ]
+ ],
+ "ncv2.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "ncv2_1.jpg": [
+  [
+   95,
+   140
+  ]
+ ],
+ "ncv2_2.jpg": [
+  [
+   65,
+   60
+  ],
+  [
+   65,
+   160
+  ]
+ ],
+ "ncv2_3.jpg": [
+  [
+   30,
+   20
+  ]
+ ],
+ "ncv3.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "ncv3_1.jpg": [
+  [
+   95,
+   140
+  ]
+ ],
+ "ncv3_2.jpg": [
+  [
+   65,
+   60
+  ],
+  [
+   65,
+   160
+  ]
+ ],
+ "ncv3_3.jpg": [
+  [
+   30,
+   20
+  ]
+ ],
+ "on.jpg": [
+  [
+   0,
+   0
+  ]
+ ],
+ "units/a.jpg": [
+  [
+   80,
+   201
+  ],
+  [
+   278,
+   201
+  ]
+ ],
+ "units/c.jpg": [
+  [
+   80,
+   201
+  ],
+  [
+   278,
+   201
+  ]
+ ],
+ "units/f.jpg": [
+  [
+   80,
+   201
+  ]
+ ],
+ "units/v.jpg": [
+  [
+   80,
+   201
+  ],
+  [
+   258,
+   168
+  ],
+  [
+   278,
+   201
+  ]
+ ]
+}
